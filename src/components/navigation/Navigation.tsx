@@ -80,7 +80,7 @@ export function Navigation() {
         onClick={() => setIsOpen(!isOpen)}
         aria-label="Toggle Menu"
       >
-        {isOpen ? <X size={28} /> : <Menu size={28} />}
+        {isOpen ? <X size={28}/> : <Menu size={28} />}
       </button>
       {isOpen && (
         <div className="absolute top-7 left-0 w-full bg-black flex flex-col space-y-2 px-5 pb-4 md:hidden">
